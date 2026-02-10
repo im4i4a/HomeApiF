@@ -1,0 +1,284 @@
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{94FCF6B3-DE5B-E919-D28A-56D0150D9787}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <NoStandardLibraries>false</NoStandardLibraries>
+    <AssemblyName>ConsoleApplication</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace>HA_WORK</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".vs\HomeApiF\CopilotIndices\17.14.1518.61961\CodeChunks.db" />
+    <None Include=".vs\HomeApiF\CopilotIndices\17.14.1518.61961\SemanticSymbols.db" />
+    <None Include=".vs\HomeApiF\FileContentIndex\146647db-ccf3-4f87-a188-2e64be864925.vsidx" />
+    <None Include=".vs\HomeApiF\FileContentIndex\7010b655-ba48-4eb8-8ea3-23f4c83ec7d9.vsidx" />
+    <None Include=".vs\HomeApiF\v17\.wsuo" />
+    <None Include=".vs\HomeApiF\v17\DocumentLayout.backup.json" />
+    <None Include=".vs\HomeApiF\v17\DocumentLayout.json" />
+    <None Include=".vs\ProjectSettings.json" />
+    <None Include=".vs\slnx.sqlite" />
+    <None Include=".vs\VSWorkspaceState.json" />
+    <None Include="HomeApi.Contracts\bin\Debug\net8.0\HomeApi.Contracts.deps.json" />
+    <None Include="HomeApi.Contracts\HomeApi.Contracts.csproj" />
+    <None Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.AssemblyInfoInputs.cache" />
+    <None Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.assets.cache" />
+    <None Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.csproj.AssemblyReference.cache" />
+    <None Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.csproj.BuildWithSkipAnalyzers" />
+    <None Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.csproj.CoreCompileInputs.cache" />
+    <None Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="HomeApi.Contracts\obj\HomeApi.Contracts.csproj.nuget.dgspec.json" />
+    <None Include="HomeApi.Contracts\obj\HomeApi.Contracts.csproj.nuget.g.props" />
+    <None Include="HomeApi.Contracts\obj\HomeApi.Contracts.csproj.nuget.g.targets" />
+    <None Include="HomeApi.Contracts\obj\project.assets.json" />
+    <None Include="HomeApi.Contracts\obj\project.nuget.cache" />
+    <None Include="HomeApi.Contracts\obj\Release\net8.0\HomeApi.Contracts.AssemblyInfoInputs.cache" />
+    <None Include="HomeApi.Contracts\obj\Release\net8.0\HomeApi.Contracts.assets.cache" />
+    <None Include="HomeApi.Contracts\obj\Release\net8.0\HomeApi.Contracts.csproj.AssemblyReference.cache" />
+    <None Include="HomeApi.Contracts\obj\Release\net8.0\HomeApi.Contracts.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="HomeApi.Data\bin\Debug\net8.0\HomeApi.Data.deps.json" />
+    <None Include="HomeApi.Data\HomeApi.Data.csproj" />
+    <None Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.AssemblyInfoInputs.cache" />
+    <None Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.assets.cache" />
+    <None Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.csproj.AssemblyReference.cache" />
+    <None Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.csproj.BuildWithSkipAnalyzers" />
+    <None Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.csproj.CoreCompileInputs.cache" />
+    <None Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="HomeApi.Data\obj\HomeApi.Data.csproj.nuget.dgspec.json" />
+    <None Include="HomeApi.Data\obj\HomeApi.Data.csproj.nuget.g.props" />
+    <None Include="HomeApi.Data\obj\HomeApi.Data.csproj.nuget.g.targets" />
+    <None Include="HomeApi.Data\obj\project.assets.json" />
+    <None Include="HomeApi.Data\obj\project.nuget.cache" />
+    <None Include="HomeApi.Data\obj\Release\net8.0\HomeApi.Data.AssemblyInfoInputs.cache" />
+    <None Include="HomeApi.Data\obj\Release\net8.0\HomeApi.Data.assets.cache" />
+    <None Include="HomeApi.Data\obj\Release\net8.0\HomeApi.Data.csproj.AssemblyReference.cache" />
+    <None Include="HomeApi.Data\obj\Release\net8.0\HomeApi.Data.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="HomeApi\.filenesting.json" />
+    <None Include="HomeApi\appsettings.Development.json" />
+    <None Include="HomeApi\appsettings.json" />
+    <None Include="HomeApi\bin\Debug\net8.0\.filenesting.json" />
+    <None Include="HomeApi\bin\Debug\net8.0\appsettings.Development.json" />
+    <None Include="HomeApi\bin\Debug\net8.0\appsettings.json" />
+    <None Include="HomeApi\bin\Debug\net8.0\HomeApi.deps.json" />
+    <None Include="HomeApi\bin\Debug\net8.0\HomeApi.runtimeconfig.json" />
+    <None Include="HomeApi\bin\Debug\net8.0\HomeApi.staticwebassets.endpoints.json" />
+    <None Include="HomeApi\bin\Debug\net8.0\HomeOptions.json" />
+    <None Include="HomeApi\HomeApi.csproj" />
+    <None Include="HomeApi\HomeApi.http" />
+    <None Include="HomeApi\HomeOptions.json" />
+    <None Include="HomeApi\obj\Debug\net8.0\ApiEndpoints.json" />
+    <None Include="HomeApi\obj\Debug\net8.0\EndpointInfo\HomeApi.json" />
+    <None Include="HomeApi\obj\Debug\net8.0\EndpointInfo\HomeApi.OpenApiFiles.cache" />
+    <None Include="HomeApi\obj\Debug\net8.0\HomeApi.AssemblyInfoInputs.cache" />
+    <None Include="HomeApi\obj\Debug\net8.0\HomeApi.assets.cache" />
+    <None Include="HomeApi\obj\Debug\net8.0\HomeApi.csproj.AssemblyReference.cache" />
+    <None Include="HomeApi\obj\Debug\net8.0\HomeApi.csproj.BuildWithSkipAnalyzers" />
+    <None Include="HomeApi\obj\Debug\net8.0\HomeApi.csproj.CoreCompileInputs.cache" />
+    <None Include="HomeApi\obj\Debug\net8.0\HomeApi.csproj.Up2Date" />
+    <None Include="HomeApi\obj\Debug\net8.0\HomeApi.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="HomeApi\obj\Debug\net8.0\HomeApi.genruntimeconfig.cache" />
+    <None Include="HomeApi\obj\Debug\net8.0\HomeApi.MvcApplicationPartsAssemblyInfo.cache" />
+    <None Include="HomeApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json" />
+    <None Include="HomeApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json" />
+    <None Include="HomeApi\obj\Debug\net8.0\rpswa.dswa.cache.json" />
+    <None Include="HomeApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json" />
+    <None Include="HomeApi\obj\Debug\net8.0\staticwebassets.build.json" />
+    <None Include="HomeApi\obj\Debug\net8.0\staticwebassets.build.json.cache" />
+    <None Include="HomeApi\obj\Debug\net8.0\swae.build.ex.cache" />
+    <None Include="HomeApi\obj\HomeApi.csproj.nuget.dgspec.json" />
+    <None Include="HomeApi\obj\HomeApi.csproj.nuget.g.props" />
+    <None Include="HomeApi\obj\HomeApi.csproj.nuget.g.targets" />
+    <None Include="HomeApi\obj\project.assets.json" />
+    <None Include="HomeApi\obj\project.nuget.cache" />
+    <None Include="HomeApi\obj\Release\net8.0\HomeApi.AssemblyInfoInputs.cache" />
+    <None Include="HomeApi\obj\Release\net8.0\HomeApi.assets.cache" />
+    <None Include="HomeApi\obj\Release\net8.0\HomeApi.csproj.AssemblyReference.cache" />
+    <None Include="HomeApi\obj\Release\net8.0\HomeApi.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="HomeApi\Properties\launchSettings.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="HomeApi.Contracts\bin\Debug\net8.0\HomeApi.Contracts.dll" />
+    <Content Include="HomeApi.Contracts\bin\Debug\net8.0\HomeApi.Contracts.pdb" />
+    <Content Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.csproj.FileListAbsolute.txt" />
+    <Content Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.dll" />
+    <Content Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.pdb" />
+    <Content Include="HomeApi.Contracts\obj\Debug\net8.0\refint\HomeApi.Contracts.dll" />
+    <Content Include="HomeApi.Contracts\obj\Debug\net8.0\ref\HomeApi.Contracts.dll" />
+    <Content Include="HomeApi.Data\bin\Debug\net8.0\HomeApi.Data.dll" />
+    <Content Include="HomeApi.Data\bin\Debug\net8.0\HomeApi.Data.pdb" />
+    <Content Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.csproj.FileListAbsolute.txt" />
+    <Content Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.dll" />
+    <Content Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.pdb" />
+    <Content Include="HomeApi.Data\obj\Debug\net8.0\refint\HomeApi.Data.dll" />
+    <Content Include="HomeApi.Data\obj\Debug\net8.0\ref\HomeApi.Data.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\AutoMapper.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Azure.Core.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Azure.Identity.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\FluentValidation.AspNetCore.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\FluentValidation.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\HomeApi.Contracts.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\HomeApi.Contracts.pdb" />
+    <Content Include="HomeApi\bin\Debug\net8.0\HomeApi.Data.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\HomeApi.Data.pdb" />
+    <Content Include="HomeApi\bin\Debug\net8.0\HomeApi.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\HomeApi.exe" />
+    <Content Include="HomeApi\bin\Debug\net8.0\HomeApi.pdb" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Extensions.Options.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.OpenApi.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\System.ClientModel.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\System.Drawing.Common.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\System.Memory.Data.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\System.Runtime.Caching.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\System.Security.Permissions.dll" />
+    <Content Include="HomeApi\bin\Debug\net8.0\System.Windows.Extensions.dll" />
+    <Content Include="HomeApi\HomeApi.csproj.user" />
+    <Content Include="HomeApi\HomeApi.sln" />
+    <Content Include="HomeApi\obj\Debug\net8.0\apphost.exe" />
+    <Content Include="HomeApi\obj\Debug\net8.0\HomeApi.csproj.FileListAbsolute.txt" />
+    <Content Include="HomeApi\obj\Debug\net8.0\HomeApi.dll" />
+    <Content Include="HomeApi\obj\Debug\net8.0\HomeApi.pdb" />
+    <Content Include="HomeApi\obj\Debug\net8.0\refint\HomeApi.dll" />
+    <Content Include="HomeApi\obj\Debug\net8.0\ref\HomeApi.dll" />
+    <Content Include="HomeApi\obj\Debug\net8.0\staticwebassets.references.upToDateCheck.txt" />
+    <Content Include="HomeApi\obj\Debug\net8.0\staticwebassets.removed.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="HomeApi.Contracts\Models\Devices\AddDeviceRequest.cs" />
+    <Compile Include="HomeApi.Contracts\Models\Devices\EditDeviceRequest.cs" />
+    <Compile Include="HomeApi.Contracts\Models\Devices\GetDevicesResponse.cs" />
+    <Compile Include="HomeApi.Contracts\Models\Home\InfoResponse.cs" />
+    <Compile Include="HomeApi.Contracts\Models\Rooms\AddRoomRequest.cs" />
+    <Compile Include="HomeApi.Contracts\Models\Rooms\GetRoomsResponse.cs" />
+    <Compile Include="HomeApi.Contracts\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs" />
+    <Compile Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.AssemblyInfo.cs" />
+    <Compile Include="HomeApi.Contracts\obj\Debug\net8.0\HomeApi.Contracts.GlobalUsings.g.cs" />
+    <Compile Include="HomeApi.Contracts\obj\Release\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs" />
+    <Compile Include="HomeApi.Contracts\obj\Release\net8.0\HomeApi.Contracts.AssemblyInfo.cs" />
+    <Compile Include="HomeApi.Contracts\obj\Release\net8.0\HomeApi.Contracts.GlobalUsings.g.cs" />
+    <Compile Include="HomeApi.Contracts\Validation\AddDeviceRequestValidator.cs" />
+    <Compile Include="HomeApi.Contracts\Validation\AddRoomRequestValidator.cs" />
+    <Compile Include="HomeApi.Contracts\Validation\EditDeviceRequestValidator.cs" />
+    <Compile Include="HomeApi.Contracts\Validation\Values.cs" />
+    <Compile Include="HomeApi.Data\HomeApiContext.cs" />
+    <Compile Include="HomeApi.Data\Models\Device.cs" />
+    <Compile Include="HomeApi.Data\Models\Room.cs" />
+    <Compile Include="HomeApi.Data\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs" />
+    <Compile Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.AssemblyInfo.cs" />
+    <Compile Include="HomeApi.Data\obj\Debug\net8.0\HomeApi.Data.GlobalUsings.g.cs" />
+    <Compile Include="HomeApi.Data\obj\Release\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs" />
+    <Compile Include="HomeApi.Data\obj\Release\net8.0\HomeApi.Data.AssemblyInfo.cs" />
+    <Compile Include="HomeApi.Data\obj\Release\net8.0\HomeApi.Data.GlobalUsings.g.cs" />
+    <Compile Include="HomeApi.Data\Queries\UpdateDeviceQuery.cs" />
+    <Compile Include="HomeApi.Data\Repos\DeviceRepository.cs" />
+    <Compile Include="HomeApi.Data\Repos\IDeviceRepository.cs" />
+    <Compile Include="HomeApi.Data\Repos\IRoomRepository.cs" />
+    <Compile Include="HomeApi.Data\Repos\RoomRepository.cs" />
+    <Compile Include="HomeApi\Configuration\Address.cs" />
+    <Compile Include="HomeApi\Configuration\Heating.cs" />
+    <Compile Include="HomeApi\Configuration\HomeOptions.cs" />
+    <Compile Include="HomeApi\Configuration\Material.cs" />
+    <Compile Include="HomeApi\Controllers\DevicesController.cs" />
+    <Compile Include="HomeApi\Controllers\HomeController.cs" />
+    <Compile Include="HomeApi\Controllers\RoomsController.cs" />
+    <Compile Include="HomeApi\MappingProfile.cs" />
+    <Compile Include="HomeApi\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs" />
+    <Compile Include="HomeApi\obj\Debug\net8.0\HomeApi.AssemblyInfo.cs" />
+    <Compile Include="HomeApi\obj\Debug\net8.0\HomeApi.GlobalUsings.g.cs" />
+    <Compile Include="HomeApi\obj\Debug\net8.0\HomeApi.MvcApplicationPartsAssemblyInfo.cs" />
+    <Compile Include="HomeApi\obj\Release\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs" />
+    <Compile Include="HomeApi\obj\Release\net8.0\HomeApi.AssemblyInfo.cs" />
+    <Compile Include="HomeApi\obj\Release\net8.0\HomeApi.GlobalUsings.g.cs" />
+    <Compile Include="HomeApi\Program.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include=".vs\HA-WORK\v17\" />
+    <Folder Include="HomeApi.Contracts\bin\Release\net8.0\" />
+    <Folder Include="HomeApi.Contracts\obj\Release\net8.0\refint\" />
+    <Folder Include="HomeApi.Contracts\obj\Release\net8.0\ref\" />
+    <Folder Include="HomeApi.Data\bin\Release\net8.0\" />
+    <Folder Include="HomeApi.Data\obj\Release\net8.0\refint\" />
+    <Folder Include="HomeApi.Data\obj\Release\net8.0\ref\" />
+    <Folder Include="HomeApi\bin\Release\net8.0\" />
+    <Folder Include="HomeApi\obj\Debug\net8.0\staticwebassets\" />
+    <Folder Include="HomeApi\obj\Release\net8.0\refint\" />
+    <Folder Include="HomeApi\obj\Release\net8.0\ref\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSHARP.Targets" />
+  <ProjectExtensions>
+    <VisualStudio AllowExistingFolder="true" />
+  </ProjectExtensions>
+</Project>
