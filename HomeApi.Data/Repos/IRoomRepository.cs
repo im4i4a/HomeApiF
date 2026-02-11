@@ -1,5 +1,6 @@
 ﻿using System.Threading.Tasks;
 using HomeApi.Data.Models;
+using HomeApi.Contracts.Models.Rooms;
 
 namespace HomeApi.Data.Repos
 {
@@ -10,5 +11,6 @@ namespace HomeApi.Data.Repos
     {
         Task<Room> GetRoomByName(string name);
         Task AddRoom(Room room);
+        Task UpdateRoom(Room room, UpdateRoomRequest request);
     }
 }

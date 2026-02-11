@@ -12,4 +12,7 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.23" />
   </ItemGroup>
 
+	<ItemGroup>
+		<ProjectReference Include="..\HomeApi.Contracts\HomeApi.Contracts.csproj" />
+	</ItemGroup>
 </Project>

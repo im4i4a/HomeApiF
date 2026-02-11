@@ -2,6 +2,7 @@
 using System.Threading.Tasks;
 using HomeApi.Data.Models;
 using Microsoft.EntityFrameworkCore;
+using HomeApi.Contracts.Models.Rooms;
 
 namespace HomeApi.Data.Repos
 {
@@ -11,12 +12,12 @@ namespace HomeApi.Data.Repos
     public class RoomRepository : IRoomRepository
     {
         private readonly HomeApiContext _context;
-        
-        public RoomRepository (HomeApiContext context)
+
+        public RoomRepository(HomeApiContext context)
         {
             _context = context;
         }
-        
+
         /// <summary>
         ///  Найти комнату по имени
         /// </summary>
@@ -24,7 +25,7 @@ namespace HomeApi.Data.Repos
         {
             return await _context.Rooms.Where(r => r.Name == name).FirstOrDefaultAsync();
         }
-        
+
         /// <summary>
         ///  Добавить новую комнату
         /// </summary>
@@ -33,7 +34,26 @@ namespace HomeApi.Data.Repos
             var entry = _context.Entry(room);
             if (entry.State == EntityState.Detached)
                 await _context.Rooms.AddAsync(room);
-            
+
+            await _context.SaveChangesAsync();
+        }
+
+        public async Task UpdateRoom(Room room, UpdateRoomRequest request)
+        {
+            if (request.Area.HasValue)
+                room.Area = request.Area.Value;
+
+            if (request.GasConnected.HasValue)
+                room.GasConnected = request.GasConnected.Value;
+
+            if (!string.IsNullOrWhiteSpace(request.Name))
+                room.Name = request.Name;
+
+            if (request.Voltage.HasValue)
+                room.Voltage = request.Voltage.Value;
+
+
+            _context.Rooms.Update(room);
             await _context.SaveChangesAsync();
         }
     }
